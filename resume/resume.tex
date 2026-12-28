@@ -1,6 +1,6 @@
 \documentclass[letterpaper,10pt]{article}
 
-\usepackage[letterpaper,top=0.35in,bottom=0.35in,left=0.55in,right=0.55in]{geometry}
+\usepackage[letterpaper,top=0.4in,bottom=0.4in,left=0.55in,right=0.55in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{helvet}
 \renewcommand{\familydefault}{\sfdefault}
@@ -29,7 +29,7 @@
   {\normalfont\normalsize\bfseries}
   {}{0pt}
   {\MakeUppercase}[\vspace{-6pt}\rule{\linewidth}{0.5pt}\vspace{-4pt}]
-\titlespacing{\section}{0pt}{4pt}{3pt}
+\titlespacing{\section}{0pt}{6pt}{3pt}
 
 \newlist{bullets}{itemize}{1}
 \setlist[bullets]{label=\textbullet, leftmargin=0.16in, labelsep=0.07in,
@@ -57,8 +57,7 @@
 
 \begin{center}
   {\fontsize{16}{18}\selectfont\bfseries Keerthana Devi Govindaraj}\\[2pt]
-  Boston, MA \textbar\ (857) 395-8132 \textbar\ \href{mailto:govindaraj.ke@northeastern.edu}{govindaraj.ke@northeastern.edu} \textbar\ \href{https://keerthanadevigovindaraj.github.io/Portfolio/}{keerthanadevigovindaraj.github.io/Portfolio}\\
-  \href{https://www.linkedin.com/in/keerthanadevig28062002/}{linkedin.com/in/keerthanadevig28062002} \textbar\ \href{https://github.com/KeerthanaDeviGovindaraj}{github.com/KeerthanaDeviGovindaraj}
+  Boston, MA \textbar\ (857) 395-8132 \textbar\ \href{mailto:govindaraj.ke@northeastern.edu}{govindaraj.ke@northeastern.edu} \textbar\ \href{https://keerthanadevigovindaraj.github.io/Portfolio/}{Portfolio} \textbar\ \href{https://www.linkedin.com/in/keerthanadevig28062002/}{LinkedIn} \textbar\ \href{https://github.com/KeerthanaDeviGovindaraj}{GitHub}
 \end{center}
 
 \section{Education}
@@ -77,13 +76,12 @@
 
 \section{Internship Experience}
 \role{Linedata}{Boston, MA}
-\sub{Product Analyst Intern}{September 2026 - December 2026}
+\sub{Product Analyst}{September 2026 - December 2026}
 \begin{bullets}
   \bi{Built the Sprint 1 legacy desktop admin screens as production-standard micro-frontends using React, Module Federation, GraphQL, EF Core and .NET, embedded by a second product team in Linedata's web platform}
   \bi{Designed 2 reusable UI layouts covering all 122 legacy admin screens and used AI-assisted development (Kiro) to cut build time by about a third, from 3-4 days to 2-3 days per screen}
   \bi{Uncovered undocumented business rules via live-database testing, including a procedure that silently truncated data}
   \bi{Mapped legacy security types onto the new web screens and flagged estimate and sequencing risks before delays}
-  \bi{Merged four feature branches into one conflict-free release with 140/140 tests passing}
 \end{bullets}
 
 \role{FITA Academy}{Chennai, India}
@@ -102,21 +100,21 @@
 \end{bullets}
 
 \section{Projects}
-\proj{Scam Interrupt (HackPrinceton, team of 2)}{\href{https://github.com/KeerthanaDeviGovindaraj/scam_interrupt}{github.com/KeerthanaDeviGovindaraj/scam\_interrupt}}
+\proj{Scam Interrupt (HackPrinceton, team of 2)}{\href{https://github.com/KeerthanaDeviGovindaraj/scam_interrupt}{GitHub}}
      {Python, FastAPI, LangChain Deep Agents, Capital One Nessie API}
 \begin{bullets}
   \bi{Built an AI agent that pauses risky bank transfers, asks a follow-up from the customer's own words to catch scammer coaching, and lets an opted-in family member approve or cancel}
   \bi{Caught 5 of 5 scams on a held-out set, fixed the rule behind all 3 false alarms, and wrote 22 offline tests}
 \end{bullets}
 
-\proj{SchemaLens}{\href{https://github.com/KeerthanaDeviGovindaraj/schemalens}{github.com/KeerthanaDeviGovindaraj/schemalens}}
+\proj{SchemaLens}{\href{https://web-sigma-six-99.vercel.app}{Live Demo} \textbar\ \href{https://github.com/KeerthanaDeviGovindaraj/schemalens}{GitHub}}
      {Python, TypeScript, React, PostgreSQL, MCP}
 \begin{bullets}
   \bi{Built a tool that makes legacy PostgreSQL databases readable with searchable docs and a read/write lineage map parsed from PL/pgSQL, plus LLM explanations audited against static analysis}
   \bi{Scored lineage at F1 1.00 on 16 hand-labeled routines (28 read/write triples), failed CI below F1 0.90, and shipped an MCP server that reads only system catalogs}
 \end{bullets}
 
-\proj{Cloud-Native Serverless App}{\href{https://github.com/KeerthanaDeviGovindaraj/tf-infra-fork}{github.com/KeerthanaDeviGovindaraj/tf-infra-fork}}
+\proj{Cloud-Native Serverless App}{\href{https://github.com/KeerthanaDeviGovindaraj/tf-infra-fork}{Infrastructure} \textbar\ \href{https://github.com/KeerthanaDeviGovindaraj/webapp-FORK}{Application}}
      {Python, FastAPI, Terraform, AWS, Packer}
 \begin{bullets}
   \bi{Provisioned AWS in 1,300+ lines of Terraform: VPC across availability zones, Auto Scaling group (3 to 5 EC2) behind an ALB, KMS-encrypted RDS PostgreSQL, Route53, ACM TLS; Packer images and GitHub Actions CI}
