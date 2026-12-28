@@ -34,7 +34,7 @@
   {\normalfont\large\bfseries}
   {}{0pt}
   {\colorsection}
-\titlespacing{\section}{0pt}{5pt}{3pt}
+\titlespacing{\section}{0pt}{3pt}{2pt}
 \newcommand{\colorsection}[1]{%
   \colorbox{barbg}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\strut #1}}}
 
@@ -46,7 +46,7 @@
 
 % ----- Experience entry: title (left, bold) + date (right); then place/subtitle line -----
 \newcommand{\role}[2]{%
-  \vspace{2pt}\noindent\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+  \vspace{1pt}\noindent\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
   \textbf{#1} & #2\\\end{tabular*}\par}
 \newcommand{\sub}[2]{%
   \noindent\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
@@ -54,7 +54,7 @@
 
 % ----- Project entry: name + date (left group) and link (right) -----
 \newcommand{\proj}[3]{%
-  \vspace{2pt}\noindent\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
+  \vspace{1pt}\noindent\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
   \textbf{#1} & #2\\\end{tabular*}\par
   {\itshape\small #3}\par\vspace{-1pt}}
 
@@ -74,10 +74,8 @@
 
 % ===== Education =====
 \section{Education}
-\role{Northeastern University, Boston, MA}{}
-\sub{M.S. in Software Engineering Systems}{Expected Dec. 2027}
-\role{SRM Institute of Science and Technology, Chennai, India}{}
-\sub{B.Tech in Electronics \& Computer Engineering}{Oct. 2020 - 2024}
+\role{Northeastern University, Boston, MA \textnormal{\textbar\ \textit{\small M.S. in Software Engineering Systems}}}{\textit{\small Expected Dec. 2027}}
+\role{SRM Institute of Science and Technology, Chennai \textnormal{\textbar\ \textit{\small B.Tech in Electronics \& Computer Eng.}}}{\textit{\small Oct. 2020 - 2024}}
 
 % ===== Technical Skills =====
 \section{Technical Skills}
@@ -125,14 +123,21 @@
      {Python, TypeScript, React, PostgreSQL, MCP}
 \begin{bullets}
   \bi{Built a tool that makes legacy PostgreSQL databases readable: searchable docs and a read/write lineage map parsed from PL/pgSQL with Postgres's own parser, plus LLM explanations audited against static analysis.}
-  \bi{Shipped an MCP server so AI assistants answer schema questions from the scan, scored accuracy on a hand-labeled benchmark in CI, and queried only system catalogs, never row data.}
+  \bi{Built an MCP server for AI tools, scored accuracy on a hand-labeled CI benchmark, and read only system catalogs, never row data.}
 \end{bullets}
 
 \proj{Cloud-Native Serverless App}{\href{https://github.com/KeerthanaDeviGovindaraj/tf-infra-fork}{Infra} \ \textbar\ \ \href{https://github.com/KeerthanaDeviGovindaraj/webapp-FORK}{App}}
      {Python, FastAPI, Terraform, AWS, Packer}
 \begin{bullets}
   \bi{Provisioned AWS in 1,300+ lines of Terraform: VPC across availability zones, Auto Scaling group (3 to 5 EC2) behind an ALB, KMS-encrypted RDS PostgreSQL, Route53, ACM TLS; Packer images and GitHub Actions CI.}
-  \bi{Built a serverless SNS, Lambda, and DynamoDB email-verification flow with token expiry and deduplication, secured with IAM, four rotating KMS keys, and Secrets Manager.}
+  \bi{Built serverless SNS, Lambda, and DynamoDB email verification with token expiry, secured by IAM, KMS keys, and Secrets Manager.}
+\end{bullets}
+
+% ===== Publications =====
+\section{Publications}
+\begin{bullets}
+  \bi{\textit{Gaze-Assisted ASD Identification: Fusing Machine Learning and Deep Learning.} IEEE ICMCSI 2024. \href{https://ieeexplore.ieee.org/document/10493902}{IEEE Xplore}}
+  \bi{\textit{DBQA: A Comprehensive Query Performance Analyzer with Django Framework.} IEEE ACCAI 2024. \href{https://ieeexplore.ieee.org/document/10601734}{IEEE Xplore}}
 \end{bullets}
 
 \end{document}
