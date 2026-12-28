@@ -31,12 +31,10 @@
 
 % ----- Section header: grey shaded bar, full width -----
 \titleformat{\section}
-  {\normalfont\large\bfseries}
+  {\normalfont\large\bfseries\scshape}
   {}{0pt}
-  {\colorsection}
-\titlespacing{\section}{0pt}{3pt}{2pt}
-\newcommand{\colorsection}[1]{%
-  \colorbox{barbg}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\strut #1}}}
+  {}[\vspace{-7pt}\rule{\linewidth}{0.6pt}\vspace{-5pt}]
+\titlespacing{\section}{0pt}{4pt}{3pt}
 
 % ----- Spacing of bullet lists -----
 \newlist{bullets}{itemize}{1}
@@ -134,6 +132,7 @@
 
 % ===== Publications =====
 \section{Publications}
+\vspace{3pt}
 \begin{bullets}
   \bi{\textit{Gaze-Assisted ASD Identification: Fusing Machine Learning and Deep Learning.} IEEE ICMCSI 2024. \href{https://ieeexplore.ieee.org/document/10493902}{IEEE Xplore}}
   \bi{\textit{DBQA: A Comprehensive Query Performance Analyzer with Django Framework.} IEEE ACCAI 2024. \href{https://ieeexplore.ieee.org/document/10601734}{IEEE Xplore}}
